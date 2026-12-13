@@ -18,16 +18,15 @@
 
 💻 Tech Stack<br>
 Languages & Web Technologies<br>
-HTML • CSS • JavaScript • TypeScript • Python • C++<br>
+HTML, CSS, JavaScript, TypeScript, Python, C++ <br>
 Frontend & Backend<br>
-React.js • Next.js • Node.js • Express.js • FastAPI<br>
+React.js, Next.js, Node.js, Express.js, FastAPI<br>
 Databases<br>
-MongoDB • SQLite • SQL<br>
+MongoDB, SQLite, SQL<br>
 AI & Development<br>
-Generative AI • LLMs • AI Agents • RAG • AI APIs<br>
+Numpy, Pandas, Seaborn, Matplotlip, skitlearn, Generative AI, LLMs, AI Agents, RAG, AI APIs<br>
 Deployment & Production<br>
-Vercel • Railway • Hostinger VPS • Ubuntu • Nginx • PM2<br><br>
-
+Vercel, Netflix, Railway, Hostinger VPS, Ubuntu, Nginx, PM2<br><br>
 🚀 What I Do<br>
 • Build modern, responsive, and scalable full-stack web applications<br>
 • Develop AI-powered applications using Generative AI and LLMs<br>
