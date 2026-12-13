@@ -1,5 +1,136 @@
 # 💫 About Me:
-👋 Hi, I'm Basit Ali<br>💻 Computer Science Graduate | Full-Stack Developer | Generative AI Engineer<br>🎓 BS Computer Science, University of Baltistan, Skardu<br>🚀 Passionate about LLM Optimization using different technique like Adam, gradient descent and other, Generative AI, Basic AI Agents, Software Engineering, and scalable web applications<br><br>🛠️ Technical Skills<br>•	Full-Stack Web Development<br>•	Software Engineering<br>•	Generative AI & AI Agents<br>•	AI Engineering & AI Orchestration<br>•	Deployment & Production Management<br>•	Data Structures & Algorithms<br>•	Competitive Programming<br>•	Analytical Problem Solving<br>•	Software Testing & Debugging<br><br>💻 Tech Stack<br>Languages & Web Technologies<br>HTML • CSS • JavaScript • TypeScript • Tailwind CSS<br>Frontend & Backend<br>React.js • Next.js • Node.js • Express.js<br>Databases<br>MongoDB • SQLite<br>AI & Development<br>Generative AI • AI Agents • AI Orchestration • Software Engineering<br>Deployment & Production<br>Vercel • Railway • Hostinger • Nginx<br><br>🚀 What I Do<br>•	Build modern, responsive, and scalable full-stack web applications<br>•	Develop AI-powered applications using Generative AI and AI Agents<br>•	Work on software engineering and production-ready systems<br>•	Solve complex problems using Data Structures & Algorithms<br>•	Explore AI orchestration and agent-based workflows<br>•	Continuously improve my analytical, debugging, and development skills<br><br>🏆 Achievements & Recognition<br>•	🎓 BS Computer Science student at the University of Baltistan, Skardu with a 3.7 CGPA<br>•	🏅 Awarded Merit-Based Scholarship by the Professional Education Foundation (PEF)<br>•	💼 Selected for a competitive 3-month AKRSP-sponsored Web Development Internship at NetBots<br>•	📄 Co-author of an IEEE conference paper published at the 2025 4th International Conference on Communication, Computing and Digital Systems (C-CODE)<br>•	💻 Recipient of the PM Youth Laptop Scheme 2025<br>•	🥇 Secured the highest score at my university with an 82.7 percentile in the National Skill Competency Test conducted by HEC and NCEAC<br>•	🏆 Qualified for Round 1 of the MITIT Coding Competition<br>•	🧩 Completed CS50x Puzzle Day activities organized by Harvard University<br>•	🌍 Secured 1,231st place among 12,885 participants from 48 countries in the HackerRank Hackathon<br>•	🤖 Participated in the IBM BOB Hackathon<br>•	🧠 Participated in an AI Automation & Productivity Tools workshop by Anthropic<br>•	⭐ Awarded Top Performer in the HEC–NCEAC Generative AI Application Developer Training, Cohort 2<br>•	🔐 Completed the Cybersecurity Fundamentals session of IDS Summer School 2026<br><br>🔬 Research & Academic Interests<br>•	Generative AI & AI Agents<br>•	AI Research<br>•	Learning Management Systems<br>•	Software Engineering<br>•	Software Testing<br>•	AI Orchestration<br>•	Research Writing<br>•	Higher Education & Emerging Technologies<br>📄 Published Research:<br>Co-author of “User-Centric Metamorphic Relations: Enhancing Learning Management Systems Across Development Phases”, presented at C-CODE 2025.<br><br>👨💻 Leadership & Community<br>🎓 Class Representative<br>Represented students in academic and administrative matters and worked closely with faculty members.<br>🏫 Chief Proctor / School Representative<br>Selected based on leadership, discipline, and academic performance. Assisted school administration in maintaining discipline and coordinating student activities.<br>🤝 Vice President — Basirat Welfare Organization<br>•	Lead welfare and community-support initiatives<br>•	Organized scholarship and financial-aid programs<br>•	Supported Ramadan ration distribution<br>•	Conducted student quiz competitions<br>•	Led a 22-member Quran Committee<br>•	Supported the management of a girls' madrasa with 60+ students<br><br>🧠 Problem Solving & Competitive Programming<br>I enjoy challenging myself through:<br>•	Data Structures & Algorithms<br>•	Competitive Programming<br>•	Coding Competitions<br>•	Analytical Problem Solving<br>•	Debugging<br>•	Algorithmic Thinking<br>I have participated in international coding competitions and hackathons, continuously working to strengthen my problem-solving and software development abilities.<br><br>🌱 Currently Exploring<br>• How to optimized LLM Model for fast response on user prompt using different technique like Adam, gradient descent, heuristic algorithm and other <br> • Generative AI <br> • AI Agents <br> • AI Orchestration <br> • Advanced Backend Systems <br> • Scalable Architectures <br> • AI Research <br><br>🤝 Open to Collaborate On<br>•	Open-source projects<br>•	Generative AI applications<br>•	AI Agent systems<br>•	Full-stack web applications<br>•	Software engineering projects<br>•	Research projects<br>•	Hackathons & technology communities<br>•	Innovative solutions to real-world problems<br><br>🎯 Future Goal<br>To pursue higher education and advanced research in AI and software engineering, while building impactful technologies that solve real-world problems and contribute to the global technology community.<br><br>🌐 Languages<br>English • Urdu • Balti • Shina<br><br>💡 Interests<br>•	🤖 Generative AI , AI Agents , Optimization of LLM with different technique<br>•	💻 Competitive Programming<br>•	🌐 Open-Source Contribution<br>•	🚀 Tech Communities & Hackathons<br>•	🔬 AI Research<br>•	👨🏫 Mentoring & Teaching<br>•	🤝 Community Welfare<br>•	🎓 Higher Education<br><br>
+👋 Hi, I'm Basit Ali<br>
+💻 Recent Computer Science Graduate | Full-Stack Developer | Junior AI Engineer<br>
+🎓 BS Computer Science, University of Baltistan, Skardu | CGPA: 3.7 (Final Results Awaited)<br>
+🚀 Passionate about Generative AI, Large Language Models, AI Agents, LLM Efficiency, Software Engineering, and scalable web applications.<br><br>
+
+🛠️ Technical Skills<br>
+• Full-Stack Web Development<br>
+• Software Engineering & Backend Development<br>
+• Generative AI & Large Language Models<br>
+• AI Agents & AI Orchestration<br>
+• Retrieval-Augmented Generation (RAG)<br>
+• AI Application Development & API Integration<br>
+• Deployment & Production Management<br>
+• Data Structures & Algorithms<br>
+• Competitive Programming & Problem Solving<br>
+• Software Testing & Debugging<br><br>
+
+💻 Tech Stack<br>
+Languages & Web Technologies<br>
+HTML • CSS • JavaScript • TypeScript • Python • C++<br>
+Frontend & Backend<br>
+React.js • Next.js • Node.js • Express.js • FastAPI<br>
+Databases<br>
+MongoDB • SQLite • SQL<br>
+AI & Development<br>
+Generative AI • LLMs • AI Agents • RAG • AI APIs<br>
+Deployment & Production<br>
+Vercel • Railway • Hostinger VPS • Ubuntu • Nginx • PM2<br><br>
+
+🚀 What I Do<br>
+• Build modern, responsive, and scalable full-stack web applications<br>
+• Develop AI-powered applications using Generative AI and LLMs<br>
+• Integrate AI models and APIs into practical software solutions<br>
+• Build RAG-based applications and experiment with AI Agent workflows<br>
+• Design backend systems, REST APIs, and database solutions<br>
+• Deploy and manage applications in production environments<br>
+• Solve programming challenges using Data Structures & Algorithms<br>
+• Collaborate with developers and international teams on technology projects<br><br>
+
+🏆 Achievements & Recognition<br>
+• 🎓 Completed BS Computer Science at the University of Baltistan, Skardu with a CGPA of 3.7 (Final Results Awaited)<br>
+• 🏅 Awarded Merit-Based Scholarship by the Professional Education Foundation (PEF)<br>
+• 💼 Selected for a competitive 3-month AKRSP-sponsored Web Development Internship at NetBots<br>
+• 📄 Co-author of an IEEE conference paper published at the 2025 4th International Conference on Communication, Computing and Digital Systems (C-CODE)<br>
+• 💻 Recipient of the PM Youth Laptop Scheme 2025<br>
+• 🥇 Secured the highest score at my university with an 82.7 percentile in the National Skill Competency Test conducted by HEC and NCEAC<br>
+• 🏆 Qualified for Round 1 of the MIT Informatics Tournament (M(IT)²)<br>
+• 🧩 Completed CS50x Puzzle Day activities organized by Harvard University<br>
+• 🌍 Secured 1,231st place among 12,885 participants from 48 countries in a HackerRank competition<br>
+• 🚀 Participated in the NASA Space Apps Challenge 2026 with the ARES MarsWalk Navigation System<br>
+• 🤖 Participated in the IBM BOB Hackathon<br>
+• 🧠 Participated in an AI Automation & Productivity Tools workshop by Anthropic<br>
+• ⭐ Awarded Top Performer in the HEC–NCEAC Generative AI Application Developer Training, Cohort 2<br>
+• 🔐 Completed the Cybersecurity Fundamentals session of IDS Summer School 2026<br>
+• 🏅 Received a Participation Award in the CALICO Fall 2026 Competitive Programming Contest, University of California, Berkeley<br><br>
+
+🔬 Research & Academic Interests<br>
+• Generative AI & Large Language Models<br>
+• AI Agents & AI Orchestration<br>
+• LLM Efficiency & Optimization<br>
+• Machine Learning & Deep Learning<br>
+• Natural Language Processing<br>
+• Software Engineering & Software Testing<br>
+• Retrieval-Augmented Generation (RAG)<br>
+• AI-Assisted Software Development<br>
+• Research Writing & Emerging Technologies<br><br>
+
+📄 Published Research:<br>
+• Co-author of “User-Centric Metamorphic Relations: Enhancing Learning Management Systems Across Development Phases”, published at IEEE C-CODE 2025.<br>
+• Co-author of “Data Collection and Analysis Empowered with AI for Robotized Olive Oil Precision Farming”, published in JECIR 2026.<br><br>
+
+👨‍💻 Leadership & Community<br>
+🎓 Class Representative<br>
+Represented students in academic and administrative matters and worked closely with faculty members.<br>
+🏫 Chief Proctor / School Representative<br>
+Selected based on leadership, discipline, and academic performance. Assisted school administration in maintaining discipline and coordinating student activities.<br>
+💻 Deputy General Secretary — UOBS Computing Society<br>
+Contribute to society administration, technical activities, student engagement, and event coordination.<br>
+🤝 Vice President — Basirat Welfare Organization<br>
+• Contributed to local welfare and community-support initiatives<br>
+• Supported scholarship and financial-assistance programs<br>
+• Contributed to Ramadan ration distribution<br>
+• Helped organize educational quiz competitions and student awards<br><br>
+
+🧠 Problem Solving & Competitive Programming<br>
+I enjoy challenging myself through:<br>
+• Data Structures & Algorithms<br>
+• Competitive Programming<br>
+• International Coding Competitions<br>
+• Analytical Problem Solving<br>
+• Software Debugging<br>
+• Algorithmic Thinking<br>
+I have participated in international coding competitions and hackathons, continuously strengthening my problem-solving abilities and software development skills.<br><br>
+
+🌱 Currently Exploring<br>
+• LLM inference optimization and efficient model serving<br>
+• Model quantization, caching, and response-time optimization<br>
+• Generative AI and Foundation Models<br>
+• AI Agents and Multi-Agent Workflows<br>
+• AI Orchestration and Tool Integration<br>
+• RAG Optimization and Evaluation<br>
+• Advanced Backend Systems<br>
+• Scalable Software Architectures<br>
+• Model Training and Fine-Tuning Techniques<br><br>
+
+🤝 Open to Collaborate On<br>
+• Open-source projects<br>
+• Generative AI applications<br>
+• AI Agent and Multi-Agent systems<br>
+• Full-stack web applications<br>
+• LLM-powered software solutions<br>
+• Backend engineering and scalable architectures<br>
+• AI and software engineering research projects<br>
+• International hackathons and technology communities<br>
+• Innovative solutions to real-world problems<br><br>
+
+🎯 Future Goal<br>
+To pursue higher education and advanced research in Artificial Intelligence and Software Engineering while building impactful technologies that solve real-world problems and contribute to the global technology community.<br><br>
+
+🌐 Languages<br>
+English • Urdu • Balti • Shina<br><br>
+
+💡 Interests<br>
+• 🤖 Generative AI & AI Agents<br>
+• 🧠 LLM Efficiency & Optimization<br>
+• 💻 Full-Stack Development & Competitive Programming<br>
+• 🌐 Open-Source Contribution<br>
+• 🚀 Technology Communities & Hackathons<br>
+• 🔬 AI Research<br>
+• 👨‍🏫 Mentoring & Teaching<br>
+• 🤝 Community Welfare<br>
+• 🎓 Higher Education
 
 
 ## 🌐 Socials:
