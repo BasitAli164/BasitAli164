@@ -27,6 +27,8 @@ AI & Development<br>
 Numpy, Pandas, Seaborn, Matplotlip, skitlearn, Generative AI, LLMs, AI Agents, RAG, AI APIs<br>
 Deployment & Production<br>
 Vercel, Netflix, Railway, Hostinger VPS, Ubuntu, Nginx, PM2<br><br>
+Developer Tools & IDEs<br>
+Git, GitHub, gitbash, powershell, VS Code, Postman, Jupyter Notebook, Google Colab, Anaconda, Miniconda, MongoDB Compass <br><br>
 🚀 What I Do<br>
 • Build modern, responsive, and scalable full-stack web applications<br>
 • Develop AI-powered applications using Generative AI and LLMs<br>
